@@ -1,0 +1,118 @@
+/* Overall page background and typography */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #eef2f6;
+  color: #1f2937;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Card layout for each section */
+div {
+  background-color: #ffffff;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border-left: 5px solid #2563eb;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Highlight the first card (Header, Contact, Hobbies) */
+div:first-of-type {
+  border-left: none;
+  border-top: 6px solid #1e3a8a;
+  background: linear-gradient(to bottom, #f8fafc, #ffffff);
+}
+
+/* Main Resume Title */
+h1 {
+  color: #1e3a8a;
+  font-size: 30px;
+  margin: 0;
+  border-bottom: 2px solid #cbd5e1;
+  padding-bottom: 8px;
+}
+
+/* Section Headings (Contact Details, Skills, Objectives) */
+h2 {
+  color: #2563eb;
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+/* Subheadings (Mobile number & Qualification) */
+h3 {
+  color: #0f766e;
+  font-size: 16px;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+/* Hobbies Subheading */
+h4 {
+  color: #4f46e5;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 5px;
+  margin-bottom: 6px;
+}
+
+/* Paragraphs */
+p {
+  color: #4b5563;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+/* Reduce extra spacing from <br> tags so layout stays tight */
+br {
+  display: block;
+  content: "";
+  margin-top: 4px;
+}
+
+/* Qualification List inside the div */
+div ul {
+  padding-left: 20px;
+  margin: 10px 0 0 0;
+}
+
+div li {
+  margin-bottom: 8px;
+  color: #374151;
+}
+
+/* Like Button */
+button {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Bottom Ordered List */
+ol {
+  background-color: #ffffff;
+  padding: 15px 35px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  color: #4b5563;
+}
+
+ol li {
+  margin-bottom: 5px;
+}
